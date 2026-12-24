@@ -13,7 +13,7 @@ Here's what I've been up-to [[Previously]]
 
 ### Elsewhere
 
-- Twitter: [@sukhethk](https://twitter.com/sukhethk)
+- Twitter: [@sukheth](https://twitter.com/sukheth)
 - Instagram [@sukheth.k](https://instagram.com/sukheth.k)
 - Strava: [@sukheth_k](https://www.strava.com/athletes/74032849)
 - LinkedIn: [Sukheth Kallupalli](https://linkedin.com/in/sukheth)
