@@ -10,7 +10,8 @@ List of things I use. Inspired by [usesthis.com](https://usesthis.com)
 - **Pixel 10 Pro**: My phone.
 - **iPad Pro 11"**: Bought this in college, was very useful then, not so much now. Now I mostly use it to consume content and use it as a second screen to my laptop sometimes
 - **Sony WH-1000XM6**: Incredible noise cancelling headphones. Makes the many hours spent in public transport productive and great for locking-in. Battery life is also amazing
-- **Soundcore v20i**: My earphones. Open-ear, hooks around my ear. Sounds very good for its form factor and complements my headphones well
+- <span style="opacity:.4"><strong>Soundcore v20i</strong>: My earphones. Open-ear, hooks around my ear. Sounds very good for its form factor and complements my headphones well</span>
+- **Shokz OpenRun Pro 2**: My running earphones
 - **Galaxy watch 7**: Works very well with my phone of course. Has been very helpful in tracking sleep and reducing screen time and missed calls
 - **Garmin Forerunner 965**: My running and training watch. This is my primary running partner — use it for all my runs, training and workout tracking
 - **Fitbit Air**: Screenless tracker for sleep tracking and maintenance metrics like HRV. Complements the Garmin, which I mostly use for runs
@@ -32,6 +33,7 @@ List of things I use. Inspired by [usesthis.com](https://usesthis.com)
 ### Fitness
 
 - **Asics Novablast 5**: My running shoes. Great daily trainer — bouncy and comfortable for everyday runs
+- **Adidas Adizero Evo SL (Woven)**: Nice bounce, but it struggles with stability
 
 ### Software
 
